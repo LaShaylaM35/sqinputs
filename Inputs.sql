@@ -14,7 +14,7 @@ values
     'london'
   ),
   (
-    'Nadi Morrison',
+    'Nadia Morrison',
     '116 Love Lane',
     '3378954783',
     'paris'
